@@ -136,3 +136,62 @@ export const designTokens = {
     }
   }
 } as const;
+// Prosperidade Components
+export { MissionCard } from './MissionCard';
+export { WisdomCard } from './WisdomCard';
+export { DayHeader } from './DayHeader';
+
+// Prosperidade Design Tokens
+export const prosperidadeTokens = {
+  colors: {
+    background: {
+      primary: '#151f32',
+      secondary: '#1a2742',
+      tertiary: '#223052',
+      input: '#1e2936',
+    },
+    prosperity: {
+      gold: '#f4a261',
+      green: '#2a9d8f',
+      blue: '#4a90e2',
+      orange: '#e76f51',
+      purple: '#7b68ee',
+    },
+    status: {
+      success: '#2a9d8f',
+      warning: '#e76f51',
+      error: '#d62828',
+    },
+    text: {
+      primary: '#e8eaed',
+      secondary: '#9aa0a6',
+      muted: '#5f6368',
+      white: '#ffffff',
+    },
+    border: '#2d3748',
+    hover: '#2a3f5f',
+  },
+  
+  missionTypes: {
+    financeira: {
+      color: '#2a9d8f',
+      icon: '💰',
+      label: 'Financeira',
+    },
+    profissional: {
+      color: '#4a90e2',
+      icon: '💼',
+      label: 'Profissional',
+    },
+    pessoal: {
+      color: '#7b68ee',
+      icon: '🌟',
+      label: 'Pessoal',
+    },
+    afiliado: {
+      color: '#f4a261',
+      icon: '🤝',
+      label: 'Afiliado',
+    },
+  },
+} as const;

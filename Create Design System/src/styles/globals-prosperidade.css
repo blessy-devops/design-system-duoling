@@ -1,0 +1,317 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  
+  /* Backgrounds - Prosperidade Dark Mode */
+  --background: #151f32;
+  --background-secondary: #1a2742;
+  --background-tertiary: #223052;
+  --foreground: #e8eaed;
+  
+  --card: #1a2742;
+  --card-foreground: #e8eaed;
+  --popover: #1a2742;
+  --popover-foreground: #e8eaed;
+  
+  /* Primary - Ouro Prosperidade */
+  --primary: #f4a261;
+  --primary-foreground: #151f32;
+  
+  /* Secondary - Verde Crescimento */
+  --secondary: #2a9d8f;
+  --secondary-foreground: #ffffff;
+  
+  /* Accent - Azul Confiança */
+  --accent: #4a90e2;
+  --accent-foreground: #ffffff;
+  
+  /* Muted */
+  --muted: #223052;
+  --muted-foreground: #9aa0a6;
+  
+  /* Destructive */
+  --destructive: #d62828;
+  --destructive-foreground: #ffffff;
+  
+  /* Border & Input */
+  --border: #2d3748;
+  --input: #2d3748;
+  --input-background: #1e2936;
+  --switch-background: #2d3748;
+  
+  /* Ring */
+  --ring: #4a90e2;
+  
+  /* Font Weights */
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --font-weight-bold: 700;
+  --font-weight-black: 900;
+  
+  /* Chart Colors - Prosperidade Theme */
+  --chart-1: #f4a261; /* Ouro */
+  --chart-2: #2a9d8f; /* Verde */
+  --chart-3: #4a90e2; /* Azul */
+  --chart-4: #e76f51; /* Laranja */
+  --chart-5: #7b68ee; /* Roxo */
+  
+  /* Radius */
+  --radius: 0.75rem;
+  
+  /* Sidebar */
+  --sidebar: #1a2742;
+  --sidebar-foreground: #e8eaed;
+  --sidebar-primary: #f4a261;
+  --sidebar-primary-foreground: #151f32;
+  --sidebar-accent: #223052;
+  --sidebar-accent-foreground: #e8eaed;
+  --sidebar-border: #2d3748;
+  --sidebar-ring: #4a90e2;
+  
+  /* Custom Prosperidade Colors */
+  --prosperity-gold: #f4a261;
+  --prosperity-green: #2a9d8f;
+  --prosperity-blue: #4a90e2;
+  --prosperity-orange: #e76f51;
+  --prosperity-purple: #7b68ee;
+  
+  /* Status Colors */
+  --status-success: #2a9d8f;
+  --status-warning: #e76f51;
+  --status-error: #d62828;
+  
+  /* Text Colors */
+  --text-primary: #e8eaed;
+  --text-secondary: #9aa0a6;
+  --text-muted: #5f6368;
+  --text-white: #ffffff;
+  
+  /* Interactive States */
+  --hover: #2a3f5f;
+  --active: #223052;
+}
+
+/* Dark mode is the default for Prosperidade */
+.dark {
+  --background: #151f32;
+  --background-secondary: #1a2742;
+  --background-tertiary: #223052;
+  --foreground: #e8eaed;
+  
+  --card: #1a2742;
+  --card-foreground: #e8eaed;
+  --popover: #1a2742;
+  --popover-foreground: #e8eaed;
+  
+  --primary: #f4a261;
+  --primary-foreground: #151f32;
+  
+  --secondary: #2a9d8f;
+  --secondary-foreground: #ffffff;
+  
+  --accent: #4a90e2;
+  --accent-foreground: #ffffff;
+  
+  --muted: #223052;
+  --muted-foreground: #9aa0a6;
+  
+  --destructive: #d62828;
+  --destructive-foreground: #ffffff;
+  
+  --border: #2d3748;
+  --input: #2d3748;
+  --input-background: #1e2936;
+  
+  --ring: #4a90e2;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-background-secondary: var(--background-secondary);
+  --color-background-tertiary: var(--background-tertiary);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  
+  /* Custom Prosperidade Colors */
+  --color-prosperity-gold: var(--prosperity-gold);
+  --color-prosperity-green: var(--prosperity-green);
+  --color-prosperity-blue: var(--prosperity-blue);
+  --color-prosperity-orange: var(--prosperity-orange);
+  --color-prosperity-purple: var(--prosperity-purple);
+  
+  --color-status-success: var(--status-success);
+  --color-status-warning: var(--status-warning);
+  --color-status-error: var(--status-error);
+  
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  --color-text-white: var(--text-white);
+  
+  --color-hover: var(--hover);
+  --color-active: var(--active);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  }
+}
+
+/**
+ * Base typography for Prosperidade
+ */
+@layer base {
+  :where(:not(:has([class*=" text-"]), :not(:has([class^="text-"])))) {
+    h1 {
+      font-size: var(--text-2xl);
+      font-weight: var(--font-weight-black);
+      line-height: 1.3;
+      color: var(--text-primary);
+    }
+
+    h2 {
+      font-size: var(--text-xl);
+      font-weight: var(--font-weight-bold);
+      line-height: 1.4;
+      color: var(--text-primary);
+    }
+
+    h3 {
+      font-size: var(--text-lg);
+      font-weight: var(--font-weight-bold);
+      line-height: 1.4;
+      color: var(--text-primary);
+    }
+
+    h4 {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+      color: var(--text-primary);
+    }
+
+    p {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.6;
+      color: var(--text-primary);
+    }
+
+    label {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+      color: var(--text-primary);
+    }
+
+    button {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    input {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+      color: var(--text-primary);
+    }
+  }
+}
+
+html {
+  font-size: var(--font-size);
+}
+
+/* Prosperidade Custom Utilities */
+@layer utilities {
+  .text-prosperity-gold {
+    color: var(--prosperity-gold);
+  }
+  
+  .text-prosperity-green {
+    color: var(--prosperity-green);
+  }
+  
+  .text-prosperity-blue {
+    color: var(--prosperity-blue);
+  }
+  
+  .text-prosperity-orange {
+    color: var(--prosperity-orange);
+  }
+  
+  .text-prosperity-purple {
+    color: var(--prosperity-purple);
+  }
+  
+  .bg-prosperity-gold {
+    background-color: var(--prosperity-gold);
+  }
+  
+  .bg-prosperity-green {
+    background-color: var(--prosperity-green);
+  }
+  
+  .bg-prosperity-blue {
+    background-color: var(--prosperity-blue);
+  }
+  
+  .bg-prosperity-orange {
+    background-color: var(--prosperity-orange);
+  }
+  
+  .bg-prosperity-purple {
+    background-color: var(--prosperity-purple);
+  }
+  
+  .border-prosperity-gold {
+    border-color: var(--prosperity-gold);
+  }
+  
+  .border-prosperity-green {
+    border-color: var(--prosperity-green);
+  }
+}
